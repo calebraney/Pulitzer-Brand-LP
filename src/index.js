@@ -1,10 +1,10 @@
 import { attr } from './utilities';
-import { scrollIn } from './interactions/scroll-in';
+import { accordion } from './interactions/accordion';
 import { load } from './interactions/load';
 import { marquee } from './interactions/marquee';
+import { scrollIn } from './interactions/scroll-in';
 import { sliderComponent } from './interactions/slider';
 import { tabs } from './interactions/tabs';
-import { accordion } from './interactions/accordion';
 
 document.addEventListener('DOMContentLoaded', function () {
   // Comment out for production
